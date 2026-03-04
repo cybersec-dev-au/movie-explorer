@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Explorer | Discover Your Next Favorite Film</title>
+    <!-- Google Fonts: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons for social links -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="overlay-gradient"></div>
+    <header>
+        <div class="header-container">
+            <h1 class="logo">Movie<span>Explorer</span></h1>
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Search for movies..." autocomplete="off">
+                <button id="searchButton">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="results-info" id="resultsInfo">
+            <h2>Popular Movies</h2>
+        </div>
+        <div class="movie-grid" id="movieGrid">
+            <!-- Movie cards will be injected here -->
+            <div class="loading-state">
+                <div class="spinner"></div>
+                <p>Curating the best films for you...</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Movie Details Modal -->
+    <div class="modal-overlay" id="movieModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeModal">
+                <i data-lucide="x"></i>
+            </button>
+            <div class="modal-body" id="modalBody">
+                <!-- Modal content will be injected by JS -->
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <p class="credits">Designed and Developed by <a href="https://au-dev-cs.vercel.app" target="_blank" class="dev-name">Au Amores</a></p>
+            <div class="social-links">
+                <a href="https://github.com/cybersec-dev-au" target="_blank" class="social-icon" title="GitHub">
+                    <i data-lucide="github"></i>
+                </a>
+                <a href="https://au-dev-cs.vercel.app" target="_blank" class="social-icon" title="Portfolio">
+                    <i data-lucide="external-link"></i>
+                </a>
+            </div>
+            <p class="tmdb-attribution">&copy; 2026 Movie Explorer. Powered by <a href="https://www.themoviedb.org/" target="_blank">TMDb</a>.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
