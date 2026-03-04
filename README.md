@@ -34,5 +34,8 @@ To run this project locally, you will need your own API key from The Movie Datab
 - **Lucide Icons** for a premium UI feel
 - **TMDb API** for high-quality movie data
 
+## 📄 License
+This project is licensed under the Apache License 2.0 - see the [LICENSE](LICENSE) file for details.
+
 ---
 Designed and Developed by [Au Amores](https://au-dev-cs.vercel.app)
